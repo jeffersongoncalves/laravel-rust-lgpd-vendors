@@ -2,6 +2,10 @@
 
 # Laravel Rust LGPD Vendors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-vendors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square)](LICENSE.md)
+
 A register of the third parties you share personal data with, for the Brazilian General Data Protection Law (LGPD, Lei 13.709/2018), for [Laravel for Rust](https://laravel.com/rust).
 
 Rust port of [jeffersongoncalves/laravel-lgpd-vendors](https://github.com/jeffersongoncalves/laravel-lgpd-vendors).
