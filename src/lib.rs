@@ -360,8 +360,7 @@ impl ServiceProvider for LgpdVendorsServiceProvider {
     }
 
     fn register(&self, app: &mut Registrar) {
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
         app.commands().add::<VendorsCommand>();
     }
 }
@@ -415,3 +414,5 @@ impl VendorsCommand {
         Ok(())
     }
 }
+
+laravel::db::migrations!(fn migrations = "database/migrations");
