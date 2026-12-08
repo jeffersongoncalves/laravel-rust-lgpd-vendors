@@ -28,7 +28,7 @@ Each vendor then tells you what it still owes.
 
 ```toml
 [dependencies]
-laravel-rust-lgpd-vendors = { git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors" }
+laravel-rust-lgpd-vendors = "0.2"
 ```
 
 ```rust
