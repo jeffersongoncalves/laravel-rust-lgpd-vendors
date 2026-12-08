@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-lgpd-vendors"
+name = "jeffersongoncalves-laravel-rust-lgpd-vendors"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "LGPD vendor register for Laravel for Rust: processors, DPAs, inte
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors"
 keywords = ["laravel", "lgpd", "privacy", "compliance", "vendors"]
+
+[lib]
+name = "laravel_rust_lgpd_vendors"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
